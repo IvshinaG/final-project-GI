@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Брускетта с томатами и базиликом",
+    "category": "Закуски",
+    "price": 320,
+    "weight": "150 г",
+    "description": "Хрустящий хлеб с ароматными томатами, свежим базиликом и оливковым маслом.",
+    "image": "images/bruschetta.jpg",
+    "cookingTime": 10
+  },
+  {
+    "id": 2,
+    "name": "Тартар из говядины",
+    "category": "Закуски",
+    "price": 590,
+    "weight": "180 г",
+    "description": "Нежная рубленая говяжья вырезка с каперсами, луком и соусом.",
+    "image": "images/tartar.jpg",
+    "cookingTime": 15
+  },
+  {
+    "id": 3,
+    "name": "Сырные шарики в панировке",
+    "category": "Закуски",
+    "price": 380,
+    "weight": "200 г",
+    "description": "Хрустящие шарики с расплавленной моцареллой и чесночным соусом.",
+    "image": "images/cheese_balls.jpg",
+    "cookingTime": 12
+  },
+  {
+    "id": 4,
+    "name": "Тыквенный крем-суп",
+    "category": "Супы",
+    "price": 350,
+    "weight": "300 мл",
+    "description": "Нежный суп-пюре с тыквой, сливками и гренками.",
+    "image": "images/pumpkin_soup.jpg",
+    "cookingTime": 25
+  },
+  {
+    "id": 5,
+    "name": "Солянка мясная сборная",
+    "category": "Супы",
+    "price": 420,
+    "weight": "350 мл",
+    "description": "Наваристый суп с различными видами мяса, солеными огурцами и оливками.",
+    "image": "images/solyanka.jpg",
+    "cookingTime": 40
+  },
+  {
+    "id": 6,
+    "name": "Стейк рибай на углях",
+    "category": "Главные блюда",
+    "price": 1250,
+    "weight": "350 г",
+    "description": "Сочный стейк из мраморной говядины с овощами гриль и соусом песто.",
+    "image": "images/ribeye.jpg",
+    "cookingTime": 20
+  },
+  {
+    "id": 7,
+    "name": "Лосось под лимонно-укропным соусом",
+    "category": "Главные блюда",
+    "price": 890,
+    "weight": "280 г",
+    "description": "Филе лосося на пару с картофельным пюре и свежим укропом.",
+    "image": "images/salmon.jpg",
+    "cookingTime": 18
+  },
+  {
+    "id": 8,
+    "name": "Паста Карбонара",
+    "category": "Главные блюда",
+    "price": 560,
+    "weight": "320 г",
+    "description": "Спагетти с беконом, сливочно-сырным соусом и яичным желтком.",
+    "image": "images/carbonara.jpg",
+    "cookingTime": 15
+  },
+  {
+    "id": 9,
+    "name": "Куриные медальоны в сливочном соусе",
+    "category": "Главные блюда",
+    "price": 520,
+    "weight": "300 г",
+    "description": "Нежная куриная грудка с грибами и сливочным соусом, подается с рисом.",
+    "image": "images/chicken_medallions.jpg",
+    "cookingTime": 22
+  },
+  {
+    "id": 10,
+    "name": "Салат Цезарь с креветками",
+    "category": "Главные блюда",
+    "price": 680,
+    "weight": "280 г",
+    "description": "Классический салат с тигровыми креветками, листьями айсберг, пармезаном и соусом.",
+    "image": "images/caesar_shrimp.jpg",
+    "cookingTime": 15
+  },
+  {
+    "id": 11,
+    "name": "Тирамису",
+    "category": "Десерты",
+    "price": 380,
+    "weight": "150 г",
+    "description": "Итальянский десерт из печенья савоярди, сыра маскарпоне и кофе.",
+    "image": "images/tiramisu.jpg",
+    "cookingTime": 0
+  },
+  {
+    "id": 12,
+    "name": "Чизкейк Нью-Йорк",
+    "category": "Десерты",
+    "price": 420,
+    "weight": "180 г",
+    "description": "Нежный творожно-сырный десерт на песочной основе с ягодным соусом.",
+    "image": "images/cheesecake.jpg",
+    "cookingTime": 0
+  },
+  {
+    "id": 13,
+    "name": "Мохито безалкогольный",
+    "category": "Напитки",
+    "price": 280,
+    "weight": "400 мл",
+    "description": "Освежающий напиток с лаймом, мятой и содовой.",
+    "image": "images/mojito.jpg",
+    "cookingTime": 5
+  },
+  {
+    "id": 14,
+    "name": "Карамельный раф",
+    "category": "Напитки",
+    "price": 320,
+    "weight": "300 мл",
+    "description": "Нежный кофейный напиток со сливками и карамельным сиропом.",
+    "image": "images/raf.jpg",
+    "cookingTime": 7
+  },
+  {
+    "id": 15,
+    "name": "Ягодный морс",
+    "category": "Напитки",
+    "price": 250,
+    "weight": "350 мл",
+    "description": "Натуральный морс из сезонных ягод.",
+    "image": "images/mors.jpg",
+    "cookingTime": 3
+  }
+]

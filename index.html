@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Очаг — Место, где рождается вкус и тепло</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <div class="flame"></div>
+                    </div>
+                    <h1 class="logo-text">Очаг</h1>
+                </div>
+                
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#hero" class="nav-link">Главная</a></li>
+                        <li><a href="#menu" class="nav-link">Меню</a></li>
+                        <li><a href="#about" class="nav-link">О нас</a></li>
+                        <li><a href="#contacts" class="nav-link">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="cart-icon-container">
+                    <button class="cart-button" id="cart-button" aria-label="Открыть корзину">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </button>
+                </div>
+                
+                <button class="mobile-menu-button" id="mobile-menu-button" aria-label="Открыть меню">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-content">
+            <button class="mobile-menu-close" id="mobile-menu-close" aria-label="Закрыть меню">
+                <i class="fas fa-times"></i>
+            </button>
+            <ul class="mobile-nav-list">
+                <li><a href="#hero" class="mobile-nav-link">Главная</a></li>
+                <li><a href="#menu" class="mobile-nav-link">Меню</a></li>
+                <li><a href="#about" class="mobile-nav-link">О нас</a></li>
+                <li><a href="#contacts" class="mobile-nav-link">Контакты</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Герой-секция -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">Место, где рождается вкус и тепло</h2>
+                <p class="hero-description">
+                    Современная кухня, сосредоточенная на качестве продуктов и идеальной технике приготовления. Наш очаг — ваше место силы.
+                </p>
+                <a href="#menu" class="hero-button">Посмотреть меню</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция меню -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <h2 class="section-title">Наше меню</h2>
+            
+            <!-- Фильтры по категориям -->
+            <div class="menu-filters">
+                <button class="filter-button active" data-category="all">Все блюда</button>
+                <button class="filter-button" data-category="Закуски">Закуски</button>
+                <button class="filter-button" data-category="Супы">Супы</button>
+                <button class="filter-button" data-category="Главные блюда">Главные блюда</button>
+                <button class="filter-button" data-category="Десерты">Десерты</button>
+                <button class="filter-button" data-category="Напитки">Напитки</button>
+            </div>
+            
+            <!-- Поиск по меню -->
+            <div class="menu-search">
+                <div class="search-container">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="menu-search" placeholder="Поиск блюд по названию...">
+                </div>
+            </div>
+            
+            <!-- Сетка карточек блюд -->
+            <div class="menu-grid" id="menu-grid">
+                <!-- Карточки будут загружены динамически -->
+                <div class="loading">Загрузка меню...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "О нас" -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Наша философия</h2>
+                    <p>В ресторане «Очаг» мы верим, что еда — это не просто потребность, а искусство, которое объединяет людей. Наша команда шеф-поваров тщательно отбирает только самые свежие и качественные продукты, чтобы создавать блюда, которые запомнятся надолго.</p>
+                    <p>Мы стремимся передать тепло и уют домашней кухни в каждом блюде, сочетая традиционные рецепты с современными кулинарными техниками. Наш ресторан — это место, где вы можете расслабиться, насладиться общением и, конечно, прекрасной едой.</p>
+                    <p>Каждое блюдо в нашем меню создается с любовью и вниманием к деталям, потому что мы уверены: именно так рождается настоящий вкус.</p>
+                </div>
+                <div class="about-image">
+                    <div class="about-image-placeholder"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция контактов -->
+    <section class="contacts-section" id="contacts">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contacts-content">
+                <div class="contacts-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Адрес</h3>
+                            <p>ул. Гагарина, 24, Москва, Россия</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Телефон</h3>
+                            <p>+7 (495) 123-45-67</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Часы работы</h3>
+                            <p>Пн-Чт: 12:00 - 23:00</p>
+                            <p>Пт-Вс: 12:00 - 00:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@ochag-restaurant.ru</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contacts-map">
+                    <div class="map-placeholder">
+                        <div class="map-overlay">
+                            <p>Карта расположения ресторана</p>
+                            <p>ул. Гагарина, 24, Москва</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <div class="flame"></div>
+                    </div>
+                    <h2 class="footer-logo-text">Очаг</h2>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    <a href="#" aria-label="VK"><i class="fab fa-vk"></i></a>
+                </div>
+                <p class="footer-copyright">&copy; 2023 Ресторан «Очаг». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно корзины -->
+    <div class="modal-overlay" id="cart-modal-overlay"></div>
+    <div class="modal cart-modal" id="cart-modal">
+        <div class="modal-header">
+            <h2 class="modal-title">Ваш заказ</h2>
+            <button class="modal-close" id="cart-close" aria-label="Закрыть корзину">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="modal-body">
+            <div class="cart-empty" id="cart-empty">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Ваша корзина пуста</p>
+                <p>Добавьте что-нибудь из меню</p>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <!-- Товары будут загружены динамически -->
+            </div>
+            <div class="cart-summary" id="cart-summary">
+                <div class="cart-total">
+                    <span>Итого:</span>
+                    <span id="cart-total-price">0 ₽</span>
+                </div>
+                <div class="cart-time">
+                    <span>Примерное время приготовления:</span>
+                    <span id="cart-total-time">~0 мин</span>
+                </div>
+                <button class="order-button" id="order-button">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно оформления заказа -->
+    <div class="modal-overlay" id="order-modal-overlay"></div>
+    <div class="modal order-modal" id="order-modal">
+        <div class="modal-header">
+            <h2 class="modal-title">Оформление заказа</h2>
+            <button class="modal-close" id="order-close" aria-label="Закрыть окно оформления заказа">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="modal-body">
+            <form id="order-form">
+                <div class="form-group">
+                    <label for="order-name">Имя *</label>
+                    <input type="text" id="order-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="order-phone">Телефон *</label>
+                    <input type="tel" id="order-phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="order-address">Адрес доставки или номер стола *</label>
+                    <input type="text" id="order-address" placeholder="Например: Стол 5 или ул. Ленина, 10, кв. 25" required>
+                </div>
+                <div class="form-group">
+                    <label for="order-comment">Комментарий к заказу</label>
+                    <textarea id="order-comment" rows="3" placeholder="Особые пожелания, аллергии и т.д."></textarea>
+                </div>
+                <div class="order-summary">
+                    <div class="order-summary-item">
+                        <span>Количество блюд:</span>
+                        <span id="order-items-count">0</span>
+                    </div>
+                    <div class="order-summary-item">
+                        <span>Сумма заказа:</span>
+                        <span id="order-total-price">0 ₽</span>
+                    </div>
+                    <div class="order-summary-item">
+                        <span>Время приготовления:</span>
+                        <span id="order-total-time">~0 мин</span>
+                    </div>
+                </div>
+                <button type="submit" class="submit-order-button">Подтвердить заказ</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Модальное окно подтверждения заказа -->
+    <div class="modal-overlay" id="confirmation-modal-overlay"></div>
+    <div class="modal confirmation-modal" id="confirmation-modal">
+        <div class="modal-header">
+            <h2 class="modal-title">Спасибо за заказ!</h2>
+            <button class="modal-close" id="confirmation-close" aria-label="Закрыть окно подтверждения">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="modal-body">
+            <div class="confirmation-content">
+                <div class="confirmation-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <p id="confirmation-message"></p>
+                <div class="confirmation-details">
+                    <p><strong>Номер заказа:</strong> <span id="confirmation-number">#456</span></p>
+                    <p><strong>Итоговая сумма:</strong> <span id="confirmation-price">0 ₽</span></p>
+                    <p><strong>Время готовности:</strong> <span id="confirmation-time">~0 мин</span></p>
+                </div>
+                <button class="confirmation-button" id="confirmation-button">Вернуться в меню</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
